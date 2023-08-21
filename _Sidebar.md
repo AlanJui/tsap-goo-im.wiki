@@ -1,6 +1,6 @@
 【目錄】：
 
-1. [安裝 RIME 作業平台](https://github.com/AlanJui/rime-taigi/wiki/1.-%E5%AE%89%E8%A3%9D-RIME-%E4%BD%9C%E6%A5%AD%E5%B9%B3%E5%8F%B0)
+1. [中州韻輸入法作業平台安裝](https://github.com/AlanJui/rime-taigi/wiki/1.-%E5%AE%89%E8%A3%9D-RIME-%E4%BD%9C%E6%A5%AD%E5%B9%B3%E5%8F%B0)
 
 1. [輸入法安裝程序](https://github.com/AlanJui/rime-taigi/wiki/2.-%E5%AE%89%E8%A3%9D-taigi-%E8%BC%B8%E5%85%A5%E6%B3%95)
 
