@@ -2,7 +2,7 @@
 
 【目錄】：
 
-1. [中州韻輸入法作業平台安裝](https://github.com/AlanJui/tsap-goo-im/wiki/1.-%E5%AE%89%E8%A3%9D-RIME-%E4%BD%9C%E6%A5%AD%E5%B9%B3%E5%8F%B0)
+1. [中州韻輸入法作業平台安裝](https://github.com/AlanJui/tsap-goo-im/wiki/1.-%E4%B8%AD%E5%B7%9E%E9%9F%BB%E8%BC%B8%E5%85%A5%E6%B3%95%E4%BD%9C%E6%A5%AD%E5%B9%B3%E5%8F%B0%E5%AE%89%E8%A3%9D)
 
 1. [輸入法安裝程序](https://github.com/AlanJui/tsap-goo-im/wiki/2.-%E8%BC%B8%E5%85%A5%E6%B3%95%E5%AE%89%E8%A3%9D%E7%A8%8B%E5%BA%8F)
 
